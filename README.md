@@ -1,4 +1,4 @@
-#Hi there, I'm Abdirahman Ahmed 👋
+Hi there, I'm Abdirahman Ahmed 👋
 
 💻 IT Professional | Cybersecurity & Network Engineer | Technical Support Specialist  
  Offensive Security, and Penetration Testing.  
@@ -32,9 +32,6 @@ Currently, I’m expanding into Offensive Security and preparing for the PNPT (P
 - IT Support: Windows, Linux, Hardware & Software troubleshooting  
 
 ---
-
-📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight)
 
 ---
 
