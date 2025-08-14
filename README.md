@@ -6,6 +6,7 @@ Hi there, I'm Abdirahman Ahmed 👋
 ---
 
 🧑‍💻 About Me
+
 I'm a motivated and detail-oriented IT professional with a strong focus on Cybersecurity, Network Engineering, and Technical Support.  
 I have hands-on experience in troubleshooting systems, securing networks, and providing practical IT solutions.
 
