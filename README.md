@@ -1,36 +1,46 @@
-Hi there, I'm Abdirahman Ahmed 👋
+Hi there, I'm Anka0X👋
 
-💻 IT Professional | Cybersecurity & Network Engineer | Technical Support Specialist  
- Offensive Security, and Penetration Testing.  
-
----
+💻 Cybersecurity & Network Engineer
+Offensive Security | Penetration Testing (PNPT Candidate)
 
 🧑‍💻 About Me
 
-I'm a motivated and detail-oriented IT professional with a strong focus on Cybersecurity, Network Engineering, and Technical Support.  
-I have hands-on experience in troubleshooting systems, securing networks, and providing practical IT solutions.
+I’m a motivated and detail-oriented professional focused on Cybersecurity and Network Engineering, with a strong interest in Offensive Security and Penetration Testing.
+I have hands-on experience in securing networks, analyzing traffic, and identifying vulnerabilities through practical labs and real-world scenarios.
 
-I hold certifications in Google IT Support and Cisco Networking, and I actively work with tools like Wireshark, Nmap, Kali Linux, and Packet Tracer.  
-Currently, I’m expanding into Offensive Security and preparing for the PNPT (Practical Network Penetration Tester) certification to enhance my ethical hacking skills and network exploitation knowledge.
+I hold certifications in Google IT Support and Cisco Networking, and I actively work with tools such as Wireshark, Nmap, Kali Linux, and Packet Tracer.
 
-
+Currently, I am preparing for the PNPT (Practical Network Penetration Tester) certification. My training focuses on internal network penetration testing, Active Directory fundamentals, enumeration, exploitation techniques, and real-world attack simulations, with an emphasis on practical, hands-on skills.
 
 💼 Experience
-- Cybersecurity Intern – CodeAlpha  
-  Developed and deployed basic security tools, created phishing awareness training modules, and gained hands-on experience in network sniffing and threat mitigation.  
 
-- IT Teacher  
-  Delivered lessons on computer basics, networking fundamentals, and cybersecurity awareness. Guided students in practical labs and troubleshooting exercises.  
+Cybersecurity Intern – CodeAlpha
 
-- Computer Technician  
-  Installed and configured computer systems, diagnosed hardware/software issues, and provided technical support to clients.
+Developed and deployed basic security tools
 
----
+Created phishing awareness training modules
 
- 🛠 Skills & Tools
-- Networking: Cisco, Mikrotik, Wireshark, Packet Tracer  
-- Cybersecurity: Kali Linux, Nmap, Burp Suite  
-- IT Support: Windows, Linux, Hardware & Software troubleshooting  
+Performed network sniffing, threat detection, and basic mitigation techniques
+
+IT Teacher
+
+Delivered lessons on computer fundamentals, networking basics, and cybersecurity awareness
+
+Guided students through hands-on labs and practical exercises
+
+🛠 Skills & Tools
+
+Networking:
+
+Cisco, MikroTik, Wireshark, Packet Tracer
+
+Cybersecurity & Offensive Security:
+
+Kali Linux, Nmap, Burp Suite
+
+Network Enumeration & Exploitation
+
+Active Directory Basics (PNPT Track)
 
 ---
 
